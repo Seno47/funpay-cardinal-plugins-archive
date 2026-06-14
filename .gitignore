@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.log
+.env
+.venv/
+venv/
+
+# Runtime Cardinal / bot data
+storage/
+logs/
+config.json
+autorobux_config.json
+orders_by_buyer_id.json
+*.session
+*.sqlite
+*.db
+
+# Local editor files
+.idea/
+.vscode/
+*.swp
