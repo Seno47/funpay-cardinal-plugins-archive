@@ -4,6 +4,12 @@ Archived Python projects for FunPay Cardinal and related game automation tools.
 
 This repository contains old public-safe copies of plugins and utilities I built for order automation, buyer communication, API integrations and delivery flows. The code is published as an archive of my work, not as a guaranteed ready-to-run product.
 
+> [!IMPORTANT]
+> This is an archive of old versions. Before real use, review the code and update it for current Cardinal, FunPay, Telegram and external service APIs.
+
+> [!IMPORTANT]
+> Это архив старых версий. Перед реальным использованием код нужно проверить и обновить под текущие API Cardinal, FunPay, Telegram и внешних сервисов.
+
 ## Status
 
 These versions may be outdated. Some marketplace pages, external APIs, game APIs, Telegram bot libraries or Cardinal internals could have changed after these files were written. Before real use, review the code, check current platform rules, update dependencies and test everything on a separate account/environment.
