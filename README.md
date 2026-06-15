@@ -6,7 +6,7 @@ These projects are published as a public-safe portfolio archive. They show the p
 
 ## Author
 
-Built by Alexander / Ivagakura.
+Built by Ivagakura.
 
 - Website: [ivagakura.com](https://ivagakura.com)
 - Telegram: [@Ivagakura](https://t.me/Ivagakura)
@@ -61,7 +61,7 @@ For `tools/durak-token-manager`:
 
 Код опубликован как часть портфолио: можно посмотреть архитектуру, логику сценариев, работу с заказами, Telegram-управление и интеграции. Перед реальным использованием код нужно проверить, обновить под актуальные API и протестировать отдельно.
 
-Автор: Александр / Ivagakura.
+Автор: Ivagakura.
 
 - Сайт: [ivagakura.com](https://ivagakura.com)
 - Telegram: [@Ivagakura](https://t.me/Ivagakura)

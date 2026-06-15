@@ -4,7 +4,7 @@ FunPay Cardinal plugin for automating Durak Online credit transfer orders.
 
 ## Author
 
-Built by Alexander / Ivagakura.
+Built by Ivagakura.
 
 - Website: [ivagakura.com](https://ivagakura.com)
 - Telegram: [@Ivagakura](https://t.me/Ivagakura)

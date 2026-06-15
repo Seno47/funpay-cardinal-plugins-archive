@@ -4,7 +4,7 @@ Standalone Telegram bot/tool for managing Durak Online token pools.
 
 ## Author
 
-Built by Alexander / Ivagakura.
+Built by Ivagakura.
 
 - Website: [ivagakura.com](https://ivagakura.com)
 - Telegram: [@Ivagakura](https://t.me/Ivagakura)
