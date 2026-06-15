@@ -2,6 +2,14 @@
 
 FunPay Cardinal plugin for automating Steam points orders through an external API.
 
+## Author
+
+Built by Alexander / Ivagakura.
+
+- Website: [ivagakura.com](https://ivagakura.com)
+- Telegram: [@Ivagakura](https://t.me/Ivagakura)
+- Telegram channel: [Ivagakura Projects](https://t.me/ivagakura_projects)
+
 ## What it does
 
 - Collects and validates the buyer's Steam profile link.
@@ -18,4 +26,4 @@ FunPay Cardinal plugin for automating Steam points orders through an external AP
 
 ## Archive Notice
 
-This is an old archived version. The original private API endpoint was removed from the public copy.
+This is an old archived version. The original private API endpoint was removed from the public copy, and the current API flow should be checked before real use.

@@ -2,6 +2,14 @@
 
 Standalone Telegram bot/tool for managing Durak Online token pools.
 
+## Author
+
+Built by Alexander / Ivagakura.
+
+- Website: [ivagakura.com](https://ivagakura.com)
+- Telegram: [@Ivagakura](https://t.me/Ivagakura)
+- Telegram channel: [Ivagakura Projects](https://t.me/ivagakura_projects)
+
 ## What it does
 
 - Stores main, intermediary and slave token groups in local config.
@@ -18,4 +26,4 @@ Standalone Telegram bot/tool for managing Durak Online token pools.
 
 ## Archive Notice
 
-This is not a FunPay Cardinal plugin. It is an old companion automation tool and may require dependency/code updates before use.
+This is not a FunPay Cardinal plugin. It is an old companion automation tool and may require dependency, Telegram bot and game API updates before use.

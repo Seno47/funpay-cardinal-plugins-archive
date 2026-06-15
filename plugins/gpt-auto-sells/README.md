@@ -2,6 +2,14 @@
 
 FunPay Cardinal plugin for selling GPT request balance.
 
+## Author
+
+Built by Alexander / Ivagakura.
+
+- Website: [ivagakura.com](https://ivagakura.com)
+- Telegram: [@Ivagakura](https://t.me/Ivagakura)
+- Telegram channel: [Ivagakura Projects](https://t.me/ivagakura_projects)
+
 ## What it does
 
 - Adds buyer balance after paid orders.
@@ -19,4 +27,4 @@ FunPay Cardinal plugin for selling GPT request balance.
 
 ## Archive Notice
 
-This is an old archived version. The OpenAI SDK, Cardinal hooks or FunPay behavior may require updates.
+This is an old archived version. The OpenAI SDK, Cardinal hooks, FunPay behavior and model/API settings may require updates before real use.

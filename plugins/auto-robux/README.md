@@ -2,6 +2,14 @@
 
 FunPay Cardinal plugin for automating Roblox Robux delivery through GamePass purchase.
 
+## Author
+
+Built by Alexander / Ivagakura.
+
+- Website: [ivagakura.com](https://ivagakura.com)
+- Telegram: [@Ivagakura](https://t.me/Ivagakura)
+- Telegram channel: [Ivagakura Projects](https://t.me/ivagakura_projects)
+
 ## What it does
 
 - Detects Roblox order amounts from FunPay orders.
@@ -21,4 +29,4 @@ FunPay Cardinal plugin for automating Roblox Robux delivery through GamePass pur
 
 ## Archive Notice
 
-This is an old archived version. Roblox APIs, Cardinal hooks and FunPay categories may require updates.
+This is an old archived version. Roblox APIs, Cardinal hooks, FunPay categories and purchase flow checks may require updates.
